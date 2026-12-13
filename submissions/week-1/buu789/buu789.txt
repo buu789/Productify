@@ -1,0 +1,46 @@
+
+PRODUCTIFY - WEEK 1
+OBJECT DISCOVERY
+
+========================================
+ABOUT ME
+========================================
+
+Name:
+Naitik Yadav
+
+Background:
+I am Naitik Yadav from IIIT Allahabad. I am a first-year student with no prior experience in design, but I am willing to learn.
+
+Design Interests:
+UI/UX, branding, illustrations
+
+Designers / Brands I Like:
+I admire Apple's minimalistic design approach and how it focuses on simplicity and usability.
+
+
+========================================
+MY PRODUCT
+========================================
+
+1. THE WHAT - MY OBJECT
+
+Object:
+Coffee cup
+
+2. THE WHY - ITS PURPOSE
+
+The product is designed to help people keep track of their caffeine intake throughout the day. Many people drink multiple cups of coffee without realizing how much caffeine they have consumed. This cup aims to make users more aware of their caffeine consumption and help them make informed decisions about their daily intake.
+
+3. THE WHO - ITS AUDIENCE
+
+The target audience includes college students, working professionals, coffee lovers, and people who regularly consume caffeinated beverages. It can be especially useful for individuals who want to monitor their caffeine intake and develop healthier consumption habits.
+
+4. THE WOW - ITS USP
+
+The cup comes with a smart caffeine tracking feature that estimates the amount of caffeine consumed with each drink and displays the total caffeine intake throughout the day. It also shows the percentage of the user's chosen daily caffeine limit that has been consumed.
+
+This makes the cup different from ordinary coffee cups by combining a familiar everyday object with a convenient caffeine-monitoring experience. It could help users become more aware of their consumption and avoid unintentionally exceeding their personal limits.
+
+
+The cup could let users select their beverage and serving size, then estimate caffeine content and update their daily total through a small display or companion app.
